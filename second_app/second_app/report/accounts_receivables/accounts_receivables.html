@@ -1,0 +1,34 @@
+<h2 class="text-center">Accounts Receivable Report</h2>
+<p><b>Code:</b> {%= filters.party %}</p>
+<p><b>Name:</b> {%= filters.customer_full_name %}</p>
+<p>Due Date: {%= filters.due_date %}</p>
+<p><b>Company:</b> {%= filters.company %}</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th class="text-right">Age (Days)</th>
+            <th>Reference</th>
+            <th>Remarks</th>
+            <th>Invoice Amount</th>
+            <th>Paid Amount</th>
+            <th>Credit Note</th>
+            <th>Outstanding Amount</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for(var i=0, l=data.length; i<l; i++) %}
+            <tr>
+                <td>{%= frappe.datetime.str_to_user(data[i].posting_date) %}</td>
+                <td class="text-right">{%= data[i].age %}</td>
+                <td>{%= data[i].voucher_no %}</td>
+                <td>{%= data[i].remarks %}</td>
+                <td class="text-right">{%= format_currency(data[i].invoice_amount) %}</td>
+                <td class="text-right">{%= format_currency(data[i].paid_amount) %}</td>
+                <td class="text-right">{%= format_currency(data[i].credit_note) %}</td>
+                <td class="text-right">{%= format_currency(data[i].outstanding_amount) %}</td>
+            </tr>
+        {%  %}
+    </tbody>
+</table>

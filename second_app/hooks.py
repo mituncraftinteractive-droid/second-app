@@ -242,3 +242,20 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+doctype_js = {
+    "Quotation": "public/js/quotation.js"
+}
+# hooks.py
+
+# Hook to run custom validation before Sales Order submission
+# second_app/second_app/hooks.py
+
+# Hook to run custom validation before Sales Order submission
+
+fixtures = [
+    "Client Script",
+    "Server Script",
+    "Custom Field",
+    "Property Setter",
+    "Print Format"
+]
