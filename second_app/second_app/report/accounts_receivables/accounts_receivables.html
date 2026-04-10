@@ -20,6 +20,7 @@
     <tbody>
         {% for(var i=0, l=data.length; i<l; i++) %}
             <tr>
+                
                 <td>{%= frappe.datetime.str_to_user(data[i].posting_date) %}</td>
                 <td class="text-right">{%= data[i].age %}</td>
                 <td>{%= data[i].voucher_no %}</td>
