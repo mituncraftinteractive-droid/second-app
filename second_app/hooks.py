@@ -259,3 +259,15 @@ fixtures = [
     "Property Setter",
     "Print Format"
 ]
+doc_events = {
+    "Sales Order": {
+        "after_insert": "second_app.api.whatsapp_notify.sales_order_whatsapp"
+    }
+}
+# scheduler_events = {
+#     "cron": {
+#         "* * * * *": [
+#             "second_app.api.interview_notification.send_interview_reminders"
+#         ]
+#     }
+# }

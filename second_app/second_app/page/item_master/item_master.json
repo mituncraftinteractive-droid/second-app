@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-06-17 14:43:36.005413",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-06-17 14:43:36.005413",
+ "modified_by": "Administrator",
+ "module": "Second App",
+ "name": "item-master",
+ "owner": "Administrator",
+ "page_name": "item-master",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Item List"
+}
